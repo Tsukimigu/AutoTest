@@ -1,0 +1,8 @@
+[32mINFO    [0m root:test_runner.py:69 0.用例ID:2 模块:登录 场景:登录成功 标题:管理员登录成功
+[32mINFO    [0m root:analyse_utils.py:39 1.解析请求数据,请求数据为：{'method': 'post', 'url': 'http://192.168.10.142/api/cloud-api/auth/login', 'headers': {'accept': 'application/json, text/plain, */*'}, 'params': None, 'data': {'username': '1000@admin', 'password': 'admin', 'sn': 'bafeddccfa0548a98765f0d1576bbb88', 'captcha': 'aaaa'}, 'json': None, 'files': None}
+[32mINFO    [0m root:send_request.py:15 2.发送http请求，请求数据为：{"code":500,"msg":"验证码错误，请重新输入！","traceId":"bb3522f79eb387b5"}
+[32mINFO    [0m root:asserts_utils.py:35 3.http响应断言内容：实际结果(500) == 预期结果(200)
+[32mINFO    [0m root:test_runner.py:69 0.用例ID:2 模块:登录 场景:登录成功 标题:管理员登录成功
+[32mINFO    [0m root:analyse_utils.py:39 1.解析请求数据,请求数据为：{'method': 'post', 'url': 'http://192.168.10.142/api/cloud-api/auth/login', 'headers': {'accept': 'application/json, text/plain, */*'}, 'params': None, 'data': {'username': '1000@admin', 'password': 'admin', 'sn': 'adfa73bb1783436390ae688380e25d3a', 'captcha': 'aaaa'}, 'json': None, 'files': None}
+[32mINFO    [0m root:send_request.py:15 2.发送http请求，请求数据为：{"code":500,"msg":"验证码错误，请重新输入！","traceId":"149bcfac283235ae"}
+[32mINFO    [0m root:asserts_utils.py:35 3.http响应断言内容：实际结果(500) == 预期结果(200)

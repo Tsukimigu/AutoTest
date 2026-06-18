@@ -1,0 +1,14 @@
+{
+  "login_001_account_not_exexits": {
+    "username": "18600000000",
+    "password": "123456",
+    "verify_code": "8888",
+    "info": "账号不存在!"
+  },
+  "login_002_password_error": {
+    "username": "18871312921",
+    "password": "1234567",
+    "verify_code": "8888",
+    "info": "密码错误!"
+  }
+}

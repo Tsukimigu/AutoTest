@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","83","ID:1--获取验证码成功","testcases","Wed Sep 17 15:28:02 CST 2025","passed","Wed Sep 17 15:28:02 CST 2025","TestRunner","test_runner","",""
+"","48","ID:2--管理员登录成功","testcases","Wed Sep 17 15:28:03 CST 2025","failed","Wed Sep 17 15:28:03 CST 2025","TestRunner","test_runner","",""
